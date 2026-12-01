@@ -1,0 +1,19 @@
+{
+  "name": "cppmcp",
+  "version-string": "1.0.0",
+  "builtin-baseline": "d92484ed3c5020c6679d095ad3e5add907887b62",
+  "dependencies": [
+    "jsoncons",
+    {
+      "name": "openssl",
+      "platform": "windows"
+    },
+    {
+      "name": "poco",
+      "features": [
+        "netssl"
+      ],
+      "platform": "windows"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Contributor/internal API reference. Shared presentation settings come from
+# the public Doxyfile; these overrides expose the complete library internals and
+# implementation source.
+
+@INCLUDE                  = Doxyfile
+
+PROJECT_BRIEF             = "Complete libCppMcp public and internal reference"
+OUTPUT_DIRECTORY          = docs/doxygen/contributor
+
+INPUT                     = libCppMcp \
+                            tests \
+                            examples
+FILE_PATTERNS             = *.h \
+                            *.hpp \
+                            *.cpp \
+                            *.cc
+EXCLUDE_PATTERNS          = */build/* \
+                            */out/*
+
+STRIP_FROM_PATH           = .
+EXTRACT_ALL               = YES
+EXTRACT_PRIVATE           = YES
+EXTRACT_PRIV_VIRTUAL      = YES
+EXTRACT_PACKAGE           = YES
+EXTRACT_LOCAL_CLASSES     = YES
+EXTRACT_LOCAL_METHODS     = YES
+INTERNAL_DOCS             = YES
+AUTOLINK_SUPPORT          = NO
+HIDE_UNDOC_MEMBERS        = NO
+HIDE_UNDOC_CLASSES        = NO
+HIDE_IN_BODY_DOCS         = NO
+
+WARN_IF_UNDOCUMENTED      = NO
+WARN_NO_PARAMDOC          = NO
+
+SOURCE_BROWSER            = NO
+INLINE_SOURCES            = NO
+VERBATIM_HEADERS          = NO
+# Doxygen's token-based source reference resolver can link unrelated local
+# identifiers to public helpers with the same short name. Document every file
+# and entity, but omit token-linked source copies and inferred relations.
+REFERENCED_BY_RELATION    = NO
+REFERENCES_RELATION       = NO
+REFERENCES_LINK_SOURCE    = NO

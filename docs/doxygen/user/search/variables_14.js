@@ -1,0 +1,6 @@
+var searchData=
+[
+  ['value_0',['value',['../structCppMcp_1_1RequestId.html#a9a56735dd0915ca3b3ee87cf058b06cf',1,'CppMcp::RequestId::value'],['../structCppMcp_1_1ProgressToken.html#a4cc6fb47ab19702daa7b44f9b59c4dde',1,'CppMcp::ProgressToken::value'],['../structCppMcp_1_1ResourceContents.html#a8c9e81bef60a1bf9ac1b2663b8ac169b',1,'CppMcp::ResourceContents::value'],['../structCppMcp_1_1ContentBlock.html#a452561ab1f838a0bd2bd6e7082060265',1,'CppMcp::ContentBlock::value'],['../structCppMcp_1_1CompletionReference.html#a7dab7a82a54c4df4ac3647ea671d6312',1,'CppMcp::CompletionReference::value'],['../structCppMcp_1_1SamplingContent.html#a3a06c5ca1088b3d6b7e57248a7c29034',1,'CppMcp::SamplingContent::value'],['../structCppMcp_1_1InputRequest.html#ae887e809afee8d6ef07b57349416a71e',1,'CppMcp::InputRequest::value'],['../structCppMcp_1_1InputResponse.html#a0ed0850f3d89eb8b1855f4adbe103910',1,'CppMcp::InputResponse::value'],['../structCppMcpServer_1_1OAuth_1_1OAuthParameterScopeRule.html#a5c8c6a8396d8f5f224ad30455cb0f026',1,'CppMcpServer::OAuth::OAuthParameterScopeRule::value']]],
+  ['values_1',['values',['../structCppMcp_1_1CompletionResult.html#a69ee6319f8da5ef643294876081123ea',1,'CppMcp::CompletionResult']]],
+  ['version_2',['version',['../structCppMcp_1_1Implementation.html#aa44305854eaab5ce64e9359dcb44e28a',1,'CppMcp::Implementation']]]
+];

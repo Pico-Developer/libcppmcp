@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['sampling_0',['sampling',['../structCppMcp_1_1ClientCapabilities.html#a7975fbe67d3692e68fd447eeb5a16203',1,'CppMcp::ClientCapabilities']]],
+  ['scope_1',['scope',['../structCppMcpServer_1_1RateLimitConfig.html#ad49abfaf3d53b36a9c3ef0ad2d00395e',1,'CppMcpServer::RateLimitConfig']]],
+  ['scopes_2',['scopes',['../structCppMcpServer_1_1OAuth_1_1OAuthParameterScopeRule.html#aeaa18087fc30f3e3c4c090969373f46b',1,'CppMcpServer::OAuth::OAuthParameterScopeRule']]],
+  ['scopes_5fsupported_3',['scopes_supported',['../structCppMcpServer_1_1OAuth_1_1OAuthConfig.html#a6bd32fc8f316e671f8fab439c880872d',1,'CppMcpServer::OAuth::OAuthConfig']]],
+  ['serverinfo_4',['serverInfo',['../structCppMcp_1_1DiscoveryResult.html#a175d384cee4be8d1e8c6bb772520cd6b',1,'CppMcp::DiscoveryResult']]],
+  ['serverruntime_5',['serverRuntime',['../structCppMcpServer_1_1Transport_1_1Binding.html#a711700a64297c3b105e08910ac851b9a',1,'CppMcpServer::Transport::Binding']]],
+  ['serverurl_6',['serverUrl',['../structCppMcpClient_1_1ClientCreateInfo.html#ac3bb75e5527cd5dbe5fc0a638b83e6bf',1,'CppMcpClient::ClientCreateInfo']]],
+  ['size_7',['size',['../structCppMcp_1_1ResourceLink.html#ac02ae4e1537b3422ba85d9fc54b2b4e9',1,'CppMcp::ResourceLink::size'],['../structCppMcp_1_1ResourceDefinition.html#aee2596598e30d29b4d0d39ff4b91ee16',1,'CppMcp::ResourceDefinition::size'],['../structCppMcpServer_1_1Resource_1_1Params.html#a5c287a92fd0e284e9f95a085b8fbdb49',1,'CppMcpServer::Resource::Params::size']]],
+  ['sizes_8',['sizes',['../structCppMcp_1_1Icon.html#a954fae03afe201abe51415133f39cea2',1,'CppMcp::Icon']]],
+  ['speedpriority_9',['speedPriority',['../structCppMcp_1_1ModelPreferences.html#ab618477c19e49e4194a63b4c82d37de7',1,'CppMcp::ModelPreferences']]],
+  ['src_10',['src',['../structCppMcp_1_1Icon.html#a28c81cd5570a6eacef7b5c7d35403b54',1,'CppMcp::Icon']]],
+  ['static_5fkeys_11',['static_keys',['../structCppMcpServer_1_1OAuth_1_1OAuthConfig.html#ab1d7c1b9cdfe889582089e08caf43afa',1,'CppMcpServer::OAuth::OAuthConfig']]],
+  ['status_12',['status',['../structCppMcp_1_1Task.html#af3b5b4cb81f80641fb9a7052f06caa2f',1,'CppMcp::Task']]],
+  ['statusmessage_13',['statusMessage',['../structCppMcp_1_1Task.html#a29f2c7a6ac00cd3fdca4d266dfaf61dc',1,'CppMcp::Task']]],
+  ['stopreason_14',['stopReason',['../structCppMcp_1_1CreateMessageResult.html#a9327dd5cca37bdd5b43c36fd7570dbb4',1,'CppMcp::CreateMessageResult']]],
+  ['stopsequences_15',['stopSequences',['../structCppMcp_1_1CreateMessageParams.html#a34138643d55f884a2c65a01478aeb827',1,'CppMcp::CreateMessageParams']]],
+  ['stream_5fkey_16',['stream_key',['../structCppMcpServer_1_1Transport_1_1AdmitOutcome.html#aa69133d2f77f4012de10d59967af526f',1,'CppMcpServer::Transport::AdmitOutcome']]],
+  ['streamkey_17',['streamKey',['../structCppMcp_1_1InputContext.html#a19b9a84e4e57a51f7883570252badc71',1,'CppMcp::InputContext::streamKey'],['../structCppMcpServer_1_1RequestContext.html#a1d28e794e845b62b99fbd9d47f3f0642',1,'CppMcpServer::RequestContext::streamKey']]],
+  ['structuredcontent_5fjsonval_18',['structuredContent_jsonval',['../structCppMcp_1_1CallToolResult.html#a72b02dca92568deee41e07c1b4d9d9fc',1,'CppMcp::CallToolResult::structuredContent_jsonval'],['../structCppMcp_1_1ToolResultContent.html#aede477d8d6effe744606f9f7a9c24565',1,'CppMcp::ToolResultContent::structuredContent_jsonval']]],
+  ['subscribe_19',['subscribe',['../structCppMcp_1_1ResourceCapability.html#ababa05e72e8a2b4de7494e0922afc747',1,'CppMcp::ResourceCapability']]],
+  ['subscriptionthreadcount_20',['subscriptionThreadCount',['../structCppMcpClient_1_1ClientCreateInfo.html#aeae7c88a3c0d43392c0198db3ec4e155',1,'CppMcpClient::ClientCreateInfo']]],
+  ['supportedversions_21',['supportedVersions',['../structCppMcp_1_1DiscoveryResult.html#a389d8d9adc6c0881a27dcd55284d57fc',1,'CppMcp::DiscoveryResult']]],
+  ['systemprompt_22',['systemPrompt',['../structCppMcp_1_1CreateMessageParams.html#a16e58d4754bc6abe52c4c6f511ccb9da',1,'CppMcp::CreateMessageParams']]]
+];

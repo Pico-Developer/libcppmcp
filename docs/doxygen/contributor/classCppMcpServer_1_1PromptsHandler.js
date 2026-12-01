@@ -1,0 +1,28 @@
+var classCppMcpServer_1_1PromptsHandler =
+[
+    [ "PromptsHandler", "classCppMcpServer_1_1PromptsHandler.html#a81c924a74a196e7ceed339518c379176", null ],
+    [ "~PromptsHandler", "classCppMcpServer_1_1PromptsHandler.html#a0ccf63bb72792be086499dd14d2440ef", null ],
+    [ "bindServer", "classCppMcpServer_1_1PromptsHandler.html#acd060e4132c661e6400200e4adc57e13", null ],
+    [ "broadcastListChanged", "classCppMcpServer_1_1PromptsHandler.html#a6a0aad14e8558fa97f693f4695aa1e2b", null ],
+    [ "broadcastListChanged", "classCppMcpServer_1_1PromptsHandler.html#ae57843506f32b5df60922d8dd793d6e7", null ],
+    [ "getServer", "classCppMcpServer_1_1PromptsHandler.html#ade8b4df2617ba478ac793630ba424d31", null ],
+    [ "getServer", "classCppMcpServer_1_1PromptsHandler.html#a00d21ad6b7e5445cdb1725f8a2c30bcd", null ],
+    [ "handle", "classCppMcpServer_1_1PromptsHandler.html#a4a73c6db8d4d8e974578f3c01362665d", null ],
+    [ "handlePromptsGet", "classCppMcpServer_1_1PromptsHandler.html#a70c41b8dc137dac9c9e92b57b6a9a378", null ],
+    [ "handlePromptsList", "classCppMcpServer_1_1PromptsHandler.html#a1abfb12dc1b89f1ec096b8f77fad7f9b", null ],
+    [ "hasPrompts", "classCppMcpServer_1_1PromptsHandler.html#a63421a4550693713b0f11ab8060ebe62", null ],
+    [ "methodNames", "classCppMcpServer_1_1PromptsHandler.html#ae548a9b870a94879c7398f87b31f8141", null ],
+    [ "notifyResourceUpdated", "classCppMcpServer_1_1PromptsHandler.html#adf5ad435591eb5b433130aa8d722a051", null ],
+    [ "onNotificationCancelCall", "classCppMcpServer_1_1PromptsHandler.html#a873cccb0a020789b52eab058ff7c0c5e", null ],
+    [ "onPromptRemoved", "classCppMcpServer_1_1PromptsHandler.html#aa69d75cb78636e85834e1bb196a3c5a0", null ],
+    [ "onStreamClosed", "classCppMcpServer_1_1PromptsHandler.html#a81258b9b5422284f2c65526269a39d64", null ],
+    [ "registerPrompt", "classCppMcpServer_1_1PromptsHandler.html#aba179d36ab030057652ea8fe654f7886", null ],
+    [ "sendNotification", "classCppMcpServer_1_1PromptsHandler.html#af91e1c5b3355077752ed0feb553ba246", null ],
+    [ "sendProgressNotification", "classCppMcpServer_1_1PromptsHandler.html#ad4ab0d33d54d50c5d5590028c1c639cc", null ],
+    [ "server", "classCppMcpServer_1_1PromptsHandler.html#a07d97e4662a1e789046a4bb3bf06ceb4", null ],
+    [ "server", "classCppMcpServer_1_1PromptsHandler.html#aef17010da6b48031a8430e3329c7d011", null ],
+    [ "snapshotPrompts", "classCppMcpServer_1_1PromptsHandler.html#a4827a14432cf8da67050ca571797378a", null ],
+    [ "unregisterPrompt", "classCppMcpServer_1_1PromptsHandler.html#af0afc42b50081415cd1391ae2c9f378c", null ],
+    [ "impl_", "classCppMcpServer_1_1PromptsHandler.html#a67177ee08e9905c9376b4e24cb6e8b1f", null ],
+    [ "registry_", "classCppMcpServer_1_1PromptsHandler.html#a535e303222d296454642d196b8374c0c", null ]
+];

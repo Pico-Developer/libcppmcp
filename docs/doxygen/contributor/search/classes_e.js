@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['param_0',['Param',['../structCppMcpServer_1_1RpcBase_1_1Param.html',1,'CppMcpServer::RpcBase']]],
+  ['params_1',['Params',['../structCppMcpServer_1_1CompletionProvider_1_1Params.html',1,'CppMcpServer::CompletionProvider::Params'],['../structCppMcpServer_1_1Prompt_1_1Params.html',1,'CppMcpServer::Prompt::Params'],['../structCppMcpServer_1_1Resource_1_1Params.html',1,'CppMcpServer::Resource::Params'],['../structCppMcpServer_1_1ResourceProvider_1_1Params.html',1,'CppMcpServer::ResourceProvider::Params'],['../structCppMcpServer_1_1ResourceTemplate_1_1Params.html',1,'CppMcpServer::ResourceTemplate::Params'],['../structCppMcpServer_1_1Tool_1_1Params.html',1,'CppMcpServer::Tool::Params']]],
+  ['pendinginput_2',['PendingInput',['../structCppMcpClient_1_1RequestTracker_1_1PendingInput.html',1,'CppMcpClient::RequestTracker']]],
+  ['pendingrequest_3',['PendingRequest',['../structCppMcpClient_1_1RequestTracker_1_1PendingRequest.html',1,'CppMcpClient::RequestTracker']]],
+  ['pococlienttransport_4',['PocoClientTransport',['../classCppMcpClient_1_1PocoClientTransport.html',1,'CppMcpClient']]],
+  ['pocorequesthandler_5',['PocoRequestHandler',['../classCppMcpServer_1_1PocoRequestHandler.html',1,'CppMcpServer']]],
+  ['pocorequesthandlerfactory_6',['PocoRequestHandlerFactory',['../classCppMcpServer_1_1PocoRequestHandlerFactory.html',1,'CppMcpServer']]],
+  ['pocotransport_7',['PocoTransport',['../classCppMcpServer_1_1PocoTransport.html',1,'CppMcpServer']]],
+  ['portraitresource_8',['PortraitResource',['../classMath3DServerExample_1_1PortraitResource.html',1,'Math3DServerExample']]],
+  ['preparedattempt_9',['PreparedAttempt',['../structCppMcpClient_1_1RequestTracker_1_1PreparedAttempt.html',1,'CppMcpClient::RequestTracker']]],
+  ['progressnotification_10',['ProgressNotification',['../structCppMcp_1_1ProgressNotification.html',1,'CppMcp']]],
+  ['progressregistry_11',['ProgressRegistry',['../classCppMcpServer_1_1ProgressRegistry.html',1,'CppMcpServer']]],
+  ['progresstoken_12',['ProgressToken',['../structCppMcp_1_1ProgressToken.html',1,'CppMcp']]],
+  ['prompt_13',['Prompt',['../classCppMcpServer_1_1Prompt.html',1,'CppMcpServer']]],
+  ['promptargument_14',['PromptArgument',['../structCppMcpServer_1_1Prompt_1_1PromptArgument.html',1,'CppMcpServer::Prompt']]],
+  ['promptargumentdefinition_15',['PromptArgumentDefinition',['../structCppMcp_1_1PromptArgumentDefinition.html',1,'CppMcp']]],
+  ['promptdefinition_16',['PromptDefinition',['../structCppMcp_1_1PromptDefinition.html',1,'CppMcp']]],
+  ['promptmessage_17',['PromptMessage',['../structCppMcp_1_1PromptMessage.html',1,'CppMcp']]],
+  ['promptshandler_18',['PromptsHandler',['../classCppMcpServer_1_1PromptsHandler.html',1,'CppMcpServer']]],
+  ['property_19',['Property',['../structCppMcpServer_1_1ToolHelper_1_1Property.html',1,'CppMcpServer::ToolHelper']]],
+  ['protocolversionpolicy_20',['ProtocolVersionPolicy',['../classCppMcpServer_1_1ProtocolVersionPolicy.html',1,'CppMcpServer']]]
+];

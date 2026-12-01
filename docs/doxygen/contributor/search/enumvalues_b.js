@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['nocontent_0',['NoContent',['../namespaceCppMcp.html#a8c5276ccb2a38b72b5b1566614f13123acd447f1ec89f564ebac583d60087df12',1,'CppMcp']]],
+  ['none_1',['None',['../classCppMcpServer_1_1AuthHelper.html#a7079b12c00cd27620c5bc211d656f6d8a6adf97f83acf6453d4a6a4b1070f3754',1,'CppMcpServer::AuthHelper::None'],['../namespaceCppMcp.html#ab5827e79e5385ecd6d81ed18e433223fa6adf97f83acf6453d4a6a4b1070f3754',1,'CppMcp::None']]],
+  ['notfound_2',['NotFound',['../namespaceCppMcp.html#a8c5276ccb2a38b72b5b1566614f13123a38c300f4fc9ce8a77aad4a30de05cad8',1,'CppMcp']]],
+  ['notice_3',['Notice',['../namespaceCppMcp.html#ae6ab2ea2047e0d2fcf68b34c71c92569a24efa7ee4511563b16144f39706d594f',1,'CppMcp']]],
+  ['notification_4',['Notification',['../classCppMcpServer_1_1McpWireProtocol.html#a81eb45fbf1252a58122e5d08e73f355aa96d008db67fc0b5551a926842bbb6a71',1,'CppMcpServer::McpWireProtocol']]],
+  ['notificationscancelled_5',['NotificationsCancelled',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689ac3d29becfb3dbb13d6347b9677d56c91',1,'CppMcp']]],
+  ['notificationsmessage_6',['NotificationsMessage',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689af36a9f0eb930bdb0c317fb0f9b815d3a',1,'CppMcp']]],
+  ['notificationsprogress_7',['NotificationsProgress',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689a2dc8623a4c7ca5d231ebe760bee9041d',1,'CppMcp']]],
+  ['notificationspromptslistchanged_8',['NotificationsPromptsListChanged',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689afb1fdbc6d509020ddb11a371dfa82957',1,'CppMcp']]],
+  ['notificationsresourceslistchanged_9',['NotificationsResourcesListChanged',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689adc109f88e887930d5e75451c93fa62a3',1,'CppMcp']]],
+  ['notificationsresourcesupdated_10',['NotificationsResourcesUpdated',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689a52965e0cddf8f502068edb85c3961100',1,'CppMcp']]],
+  ['notificationssubscriptionsacknowledged_11',['NotificationsSubscriptionsAcknowledged',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689ab256155e0202b78146ac28e9679cdac2',1,'CppMcp']]],
+  ['notificationstasks_12',['NotificationsTasks',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689a761a4fe72df76de95fa98aec57ba6674',1,'CppMcp']]],
+  ['notificationstoolslistchanged_13',['NotificationsToolsListChanged',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689ad888c985d0f992cafac509f7872f19a0',1,'CppMcp']]],
+  ['notimplemented_14',['NotImplemented',['../namespaceCppMcp.html#a8c5276ccb2a38b72b5b1566614f13123a997ca4ce119685f40f03a9a8a6c5346e',1,'CppMcp']]],
+  ['number_15',['Number',['../namespaceCppMcpServer_1_1ToolHelper.html#a45288f5e2c1244913836e1e8f51d7d7bab2ee912b91d69b435159c7c3f6df7f5f',1,'CppMcpServer::ToolHelper']]]
+];

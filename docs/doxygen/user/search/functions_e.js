@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['paramsjsonobj_0',['paramsJsonObj',['../namespaceCppMcpClient_1_1InputRequestEventHelper.html#af80c99fa7adc6135114001fa1ed5f6aa',1,'CppMcpClient::InputRequestEventHelper::paramsJsonObj()'],['../namespaceCppMcpClient_1_1NotificationEventHelper.html#a458817c7a41d854105eb3e10d3887977',1,'CppMcpClient::NotificationEventHelper::paramsJsonObj()']]],
+  ['parsecompletionrefkind_1',['parseCompletionRefKind',['../namespaceCppMcp.html#a3b0eb8abc9424e7bfd136dbbbecba50d',1,'CppMcp']]],
+  ['parsecontenttype_2',['parseContentType',['../namespaceCppMcp.html#abe355c32c3147233c4d50e38e3d0737a',1,'CppMcp']]],
+  ['parsecreatemessageresult_3',['parseCreateMessageResult',['../namespaceCppMcp.html#afcf56ae5a4da08e9093984931e7e1792',1,'CppMcp']]],
+  ['parseelicitationaction_4',['parseElicitationAction',['../namespaceCppMcp.html#a1b89b8d67b3b8c091e652a77bda961b7',1,'CppMcp']]],
+  ['parseelicitationmode_5',['parseElicitationMode',['../namespaceCppMcp.html#a5afa571c1f9e06663992ddd9af24707b',1,'CppMcp']]],
+  ['parseelicitresult_6',['parseElicitResult',['../namespaceCppMcp.html#ab1f7d536bce420c848a381c985029ecd',1,'CppMcp']]],
+  ['parselistrootsresult_7',['parseListRootsResult',['../namespaceCppMcp.html#aada31485035ccfac61008950fb549745',1,'CppMcp']]],
+  ['parseloglevel_8',['parseLogLevel',['../namespaceCppMcp.html#a05106b72b8716d1b99448bd2984eb429',1,'CppMcp']]],
+  ['parsemessagerole_9',['parseMessageRole',['../namespaceCppMcp.html#a51c3c877fd3e166fc497dad28e1db215',1,'CppMcp']]],
+  ['parsetasksupport_10',['parseTaskSupport',['../namespaceCppMcp.html#aff84dd62166aa12f564443d6cf31711e',1,'CppMcp']]],
+  ['pollintervalms_11',['pollIntervalMs',['../namespaceCppMcpClient_1_1TasksEventHelper.html#a734571c4d819069a4edce311472bb98b',1,'CppMcpClient::TasksEventHelper']]],
+  ['prefixmatches_12',['prefixMatches',['../namespaceCppMcpServer_1_1CompletionHelper.html#a8b5e3af9d9d620bf44dba4c275fd4213',1,'CppMcpServer::CompletionHelper']]],
+  ['progress_13',['progress',['../namespaceCppMcpClient_1_1NotificationEventHelper.html#aa8da424f6c6ef8a605a4e16c21f8f898',1,'CppMcpClient::NotificationEventHelper']]],
+  ['progressmessage_14',['progressMessage',['../namespaceCppMcpClient_1_1NotificationEventHelper.html#afb0c7a02cfca8401d0e2a2055688b3f7',1,'CppMcpClient::NotificationEventHelper']]],
+  ['progressresult_15',['progressResult',['../namespaceCppMcpClient_1_1NotificationEventHelper.html#af913b79169960b7eded9fb5371f05206',1,'CppMcpClient::NotificationEventHelper']]],
+  ['progresstoken_16',['progressToken',['../namespaceCppMcpClient_1_1NotificationEventHelper.html#afa0cc203081323c8018754f7aa27e88c',1,'CppMcpClient::NotificationEventHelper']]],
+  ['prompt_17',['Prompt',['../classCppMcpServer_1_1Prompt.html#a92b603f19b32ce8dc11857e568cd3242',1,'CppMcpServer::Prompt']]],
+  ['promptresult_18',['promptResult',['../namespaceCppMcpClient_1_1PromptsEventHelper.html#acc69f2bea598ca2354a7135263ac45e0',1,'CppMcpClient::PromptsEventHelper']]],
+  ['protectedresourcemetadatajsonobj_19',['protectedResourceMetadataJsonObj',['../classCppMcpServer_1_1Transport.html#a7ac590a85a36838f659ab92d38203fb3',1,'CppMcpServer::Transport']]],
+  ['protectedresourcemetadatapath_20',['protectedResourceMetadataPath',['../classCppMcpServer_1_1Transport.html#a1692532d22e4358e9d961b9782ba4d49',1,'CppMcpServer::Transport']]],
+  ['protectrequeststateaes256gcm_21',['protectRequestStateAes256Gcm',['../namespaceCppMcpServer.html#a2b56098f9a002021ed7e20b5321d4122',1,'CppMcpServer']]],
+  ['protectrequeststatehmacsha256_22',['protectRequestStateHmacSha256',['../namespaceCppMcpServer.html#abaf586e6d11b103f9b98226487d2efe4',1,'CppMcpServer']]],
+  ['provideinput_23',['provideInput',['../classCppMcpClient_1_1MCPClient.html#a081cfeb13fbb0801a795d7ad08142e7c',1,'CppMcpClient::MCPClient']]]
+];

@@ -1,0 +1,26 @@
+var classCppMcpServer_1_1CompletionHandler =
+[
+    [ "CompletionHandler", "classCppMcpServer_1_1CompletionHandler.html#a910e1b07dc3c805b6d278edc2994541f", null ],
+    [ "~CompletionHandler", "classCppMcpServer_1_1CompletionHandler.html#ae4bc6c088989aa5453f3b1244cc650eb", null ],
+    [ "bindServer", "classCppMcpServer_1_1CompletionHandler.html#acd060e4132c661e6400200e4adc57e13", null ],
+    [ "broadcastListChanged", "classCppMcpServer_1_1CompletionHandler.html#ae57843506f32b5df60922d8dd793d6e7", null ],
+    [ "getServer", "classCppMcpServer_1_1CompletionHandler.html#ade8b4df2617ba478ac793630ba424d31", null ],
+    [ "getServer", "classCppMcpServer_1_1CompletionHandler.html#a00d21ad6b7e5445cdb1725f8a2c30bcd", null ],
+    [ "handle", "classCppMcpServer_1_1CompletionHandler.html#a7d6670975be4eee8b24b4044c8641037", null ],
+    [ "handleComplete", "classCppMcpServer_1_1CompletionHandler.html#a04345b2baad52b1f8f7cfb45b746e27b", null ],
+    [ "hasCompletionProviders", "classCppMcpServer_1_1CompletionHandler.html#a452e801180c71ac6abc7d8e2d4ad61a6", null ],
+    [ "methodNames", "classCppMcpServer_1_1CompletionHandler.html#ae548a9b870a94879c7398f87b31f8141", null ],
+    [ "notifyResourceUpdated", "classCppMcpServer_1_1CompletionHandler.html#adf5ad435591eb5b433130aa8d722a051", null ],
+    [ "onNotificationCancelCall", "classCppMcpServer_1_1CompletionHandler.html#a873cccb0a020789b52eab058ff7c0c5e", null ],
+    [ "onProviderRemoved", "classCppMcpServer_1_1CompletionHandler.html#a70215f85a268b8e41b1b77612b75c1aa", null ],
+    [ "onStreamClosed", "classCppMcpServer_1_1CompletionHandler.html#a81258b9b5422284f2c65526269a39d64", null ],
+    [ "registerCompletionProvider", "classCppMcpServer_1_1CompletionHandler.html#a80ad4bc731fea51891c17f49a7cfa518", null ],
+    [ "sendNotification", "classCppMcpServer_1_1CompletionHandler.html#af91e1c5b3355077752ed0feb553ba246", null ],
+    [ "sendProgressNotification", "classCppMcpServer_1_1CompletionHandler.html#ad4ab0d33d54d50c5d5590028c1c639cc", null ],
+    [ "server", "classCppMcpServer_1_1CompletionHandler.html#a07d97e4662a1e789046a4bb3bf06ceb4", null ],
+    [ "server", "classCppMcpServer_1_1CompletionHandler.html#aef17010da6b48031a8430e3329c7d011", null ],
+    [ "snapshotCompletionProviders", "classCppMcpServer_1_1CompletionHandler.html#a3db8ecca693277ba406916223a84e424", null ],
+    [ "unregisterCompletionProvider", "classCppMcpServer_1_1CompletionHandler.html#ab2a5f5ae4f8f5f7471e9170f583f1b5e", null ],
+    [ "impl_", "classCppMcpServer_1_1CompletionHandler.html#a67177ee08e9905c9376b4e24cb6e8b1f", null ],
+    [ "registry_", "classCppMcpServer_1_1CompletionHandler.html#acc0c89327755960868910ab6492bf2bd", null ]
+];

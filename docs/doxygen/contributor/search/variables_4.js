@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['elicitation_0',['elicitation',['../structCppMcp_1_1ClientCapabilities.html#aba3cc766e4379b492fb29348a10a10ea',1,'CppMcp::ClientCapabilities']]],
+  ['enabled_1',['enabled',['../structCppMcpServer_1_1RateLimitRule.html#a86f4716c24ad101ae6968e0b72cc9824',1,'CppMcpServer::RateLimitRule::enabled'],['../structCppMcpServer_1_1RateLimitConfig.html#aa799b04f28bd70bb0d6309a89453fd0e',1,'CppMcpServer::RateLimitConfig::enabled']]],
+  ['enumvalues_2',['enumValues',['../structCppMcpServer_1_1ToolHelper_1_1Property.html#ac7908964f7d33cbc85ad9bb71a1080a3',1,'CppMcpServer::ToolHelper::Property']]],
+  ['environ_3',['environ',['../ChildProcessPosix_8cpp.html#aa006daaf11f1e2e45a6ababaf463212b',1,'ChildProcessPosix.cpp']]],
+  ['error_4',['error',['../structCppMcp_1_1Task.html#ad3914021e4059948add689b7cac0d63c',1,'CppMcp::Task::error'],['../structCppMcpServer_1_1JsonSchemaValidator_1_1Result.html#a9275cacebd23e22805834a160432957d',1,'CppMcpServer::JsonSchemaValidator::Result::error'],['../structCppMcpServer_1_1TokenValidationResult.html#a8e4885f448db8d091af5d7bd3f83f0c8',1,'CppMcpServer::TokenValidationResult::error']]],
+  ['error_5fdescription_5',['error_description',['../structCppMcpServer_1_1TokenValidationResult.html#a355fdd8b4bf4210ecc6a598bb9da257e',1,'CppMcpServer::TokenValidationResult']]],
+  ['error_5fresponse_6',['error_response',['../structCppMcpServer_1_1McpWireProtocol_1_1IncomingJsonRpcPreflight.html#ad210f303f3e389e2fd7ab2605854c00d',1,'CppMcpServer::McpWireProtocol::IncomingJsonRpcPreflight']]],
+  ['event_7',['event',['../structCppMcpClient_1_1RequestTracker_1_1Cancellation.html#a8911cc471f86aebd42cbd36d4d1acaf7',1,'CppMcpClient::RequestTracker::Cancellation::event'],['../structCppMcpClient_1_1RequestTracker_1_1ResponseOutcome.html#a0d8d6d6f95bc8d944971853f7b0fff27',1,'CppMcpClient::RequestTracker::ResponseOutcome::event'],['../structCppMcpClient_1_1RequestTracker_1_1TimedOutRequest.html#a4c39ce7de8575637870181e5961bd32c',1,'CppMcpClient::RequestTracker::TimedOutRequest::event']]],
+  ['event_5fcallback_5f_8',['event_callback_',['../classCppMcpClient_1_1MCPClient_1_1Impl.html#a51b9255ed1694373bdeb38580965205f',1,'CppMcpClient::MCPClient::Impl']]],
+  ['event_5fpool_9',['event_pool',['../structCppMcpClient_1_1MCPClient_1_1Impl_1_1RunResources.html#a9e4549b8fc9bdb9ab552f28e9195d07e',1,'CppMcpClient::MCPClient::Impl::RunResources']]],
+  ['eventcallback_10',['eventCallback',['../structCppMcpClient_1_1ClientCreateInfo.html#a4dde339764ac168e7ce881a3343a84cd',1,'CppMcpClient::ClientCreateInfo']]],
+  ['events_11',['events',['../structCppMcpClient_1_1RequestTracker_1_1InputOutcome.html#a225153189a1cfdd51a5a7abba2863f9a',1,'CppMcpClient::RequestTracker::InputOutcome']]],
+  ['eventthreadcount_12',['eventThreadCount',['../structCppMcpClient_1_1ClientCreateInfo.html#ae65fa0e3054dc1cafa1b47a4dde922cb',1,'CppMcpClient::ClientCreateInfo']]],
+  ['experimental_5fcapabilities_5fjson_5f_13',['experimental_capabilities_json_',['../classCppMcpServer_1_1MCPServer_1_1Impl.html#a800e653b06c4b7ba65f2c9ae0787234e',1,'CppMcpServer::MCPServer::Impl']]],
+  ['experimental_5fcapabilities_5fjsonobj_5f_14',['experimental_capabilities_jsonObj_',['../classCppMcpServer_1_1MCPServer_1_1Impl.html#a48e14659d148d2c85177f43273718e6c',1,'CppMcpServer::MCPServer::Impl']]],
+  ['experimental_5fjsonobj_15',['experimental_jsonObj',['../structCppMcp_1_1ClientCapabilities.html#a174f2e4cc1b5cb1b130a77f0ffe99a93',1,'CppMcp::ClientCapabilities::experimental_jsonObj'],['../structCppMcp_1_1ServerCapabilities.html#a50bf44efbe67fa6666e68a8a74387a95',1,'CppMcp::ServerCapabilities::experimental_jsonObj']]],
+  ['experimental_5fmutex_5f_16',['experimental_mutex_',['../classCppMcpServer_1_1MCPServer_1_1Impl.html#a093cdea2cbb6fa4fadc45c4be8db6cb7',1,'CppMcpServer::MCPServer::Impl']]],
+  ['expiresat_17',['expiresAt',['../structCppMcpServer_1_1TaskManager_1_1TaskState.html#aece5850c508d22f7acb5692aa4e4aac8',1,'CppMcpServer::TaskManager::TaskState']]],
+  ['extension_5fmethod_5fhandlers_5f_18',['extension_method_handlers_',['../classCppMcpServer_1_1MCPServer_1_1Impl.html#a8cbe0034547a057cd0ec5914042fd390',1,'CppMcpServer::MCPServer::Impl']]],
+  ['extensions_5fjsonobj_19',['extensions_jsonObj',['../structCppMcp_1_1ClientCapabilities.html#a4dd647d68df7747ff7824bf14c82b676',1,'CppMcp::ClientCapabilities::extensions_jsonObj'],['../structCppMcp_1_1ServerCapabilities.html#a6a134d8de2aaab44bfbcd963fff72c52',1,'CppMcp::ServerCapabilities::extensions_jsonObj']]],
+  ['extra_5fkey_20',['extra_key',['../structCppMcpServer_1_1RateLimitRequest.html#a45a691e2960244bfda50e7c636d4da56',1,'CppMcpServer::RateLimitRequest']]]
+];

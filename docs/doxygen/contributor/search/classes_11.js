@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['task_0',['Task',['../structCppMcp_1_1Task.html',1,'CppMcp']]],
+  ['taskmanager_1',['TaskManager',['../classCppMcpServer_1_1TaskManager.html',1,'CppMcpServer']]],
+  ['taskstate_2',['TaskState',['../structCppMcpServer_1_1TaskManager_1_1TaskState.html',1,'CppMcpServer::TaskManager']]],
+  ['textcontent_3',['TextContent',['../structCppMcp_1_1TextContent.html',1,'CppMcp']]],
+  ['textresourcecontents_4',['TextResourceContents',['../structCppMcp_1_1TextResourceContents.html',1,'CppMcp']]],
+  ['threadpool_5',['ThreadPool',['../classCppMcp_1_1ThreadPool.html',1,'CppMcp']]],
+  ['timedoutrequest_6',['TimedOutRequest',['../structCppMcpClient_1_1RequestTracker_1_1TimedOutRequest.html',1,'CppMcpClient::RequestTracker']]],
+  ['tokenvalidationresult_7',['TokenValidationResult',['../structCppMcpServer_1_1TokenValidationResult.html',1,'CppMcpServer']]],
+  ['tool_8',['Tool',['../classCppMcpServer_1_1Tool.html',1,'CppMcpServer']]],
+  ['toolannotations_9',['ToolAnnotations',['../structCppMcp_1_1ToolAnnotations.html',1,'CppMcp']]],
+  ['tooldefinition_10',['ToolDefinition',['../structCppMcp_1_1ToolDefinition.html',1,'CppMcp::ToolDefinition'],['../structCppMcpServer_1_1ToolDefinition.html',1,'CppMcpServer::ToolDefinition']]],
+  ['toolresultcontent_11',['ToolResultContent',['../structCppMcp_1_1ToolResultContent.html',1,'CppMcp']]],
+  ['toolshandler_12',['ToolsHandler',['../classCppMcpServer_1_1ToolsHandler.html',1,'CppMcpServer']]],
+  ['toolusecontent_13',['ToolUseContent',['../structCppMcp_1_1ToolUseContent.html',1,'CppMcp']]],
+  ['transformvectortool_14',['TransformVectorTool',['../classMath3DServerExample_1_1TransformVectorTool.html',1,'Math3DServerExample']]],
+  ['transport_15',['Transport',['../classCppMcpClient_1_1Transport.html',1,'CppMcpClient::Transport'],['../classCppMcpServer_1_1Transport.html',1,'CppMcpServer::Transport']]]
+];

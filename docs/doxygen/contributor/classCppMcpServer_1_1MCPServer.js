@@ -1,0 +1,28 @@
+var classCppMcpServer_1_1MCPServer =
+[
+    [ "Impl", "classCppMcpServer_1_1MCPServer_1_1Impl.html", "classCppMcpServer_1_1MCPServer_1_1Impl" ],
+    [ "MCPServer", "classCppMcpServer_1_1MCPServer.html#ad4980dc9000337c74c6dbcce98709993", null ],
+    [ "~MCPServer", "classCppMcpServer_1_1MCPServer.html#a26121a67cef001557e5b0c3b5ad130ae", null ],
+    [ "broadcastNotification", "classCppMcpServer_1_1MCPServer.html#aa470af9405f684572e0a5340b49f8684", null ],
+    [ "experimentalCapabilitiesJsonObj", "classCppMcpServer_1_1MCPServer.html#a5b2e2fb14ddf4dcb821497b42cd57815", null ],
+    [ "getServerInfo", "classCppMcpServer_1_1MCPServer.html#a4b456514109018ba01a16bca076a643e", null ],
+    [ "getServerInstructions", "classCppMcpServer_1_1MCPServer.html#a098202fe3aaf30752625e402f9aacf00", null ],
+    [ "getServerName", "classCppMcpServer_1_1MCPServer.html#a00a7cd9c5d50be2f5fb170743f3cd313", null ],
+    [ "getServerVersion", "classCppMcpServer_1_1MCPServer.html#ad52b94be148c8c506c9fe00db01522cc", null ],
+    [ "notifyResourceUpdated", "classCppMcpServer_1_1MCPServer.html#a2a40ac30a005f17774ad3a25c811f88f", null ],
+    [ "notifyTaskUpdated", "classCppMcpServer_1_1MCPServer.html#af1b70ce407bf9936841630dd1f870024", null ],
+    [ "onNotificationCancelCall", "classCppMcpServer_1_1MCPServer.html#a1f7949d84ef0c9a8087839a17c123386", null ],
+    [ "rateLimiter", "classCppMcpServer_1_1MCPServer.html#aaeae0fa36a0f381ed48d59b1f322682a", null ],
+    [ "rateLimiter", "classCppMcpServer_1_1MCPServer.html#a864046eb8c54df3e4e4fff8ba339246c", null ],
+    [ "registerExperimentalCapability", "classCppMcpServer_1_1MCPServer.html#a8a670489a029e9ba3d2105265972e96a", null ],
+    [ "registerMethodHandler", "classCppMcpServer_1_1MCPServer.html#ad919a1f992db3e276fdd69e1acb54918", null ],
+    [ "registerObject", "classCppMcpServer_1_1MCPServer.html#a2585b7f3bcd596f7f138395bd93c3531", null ],
+    [ "sendLogMessage", "classCppMcpServer_1_1MCPServer.html#a4e7df1f31e298974a299b658e3091556", null ],
+    [ "sendNotification", "classCppMcpServer_1_1MCPServer.html#a62e0ba7b41d7450656cd20aa9b02d5f6", null ],
+    [ "sendProgressNotification", "classCppMcpServer_1_1MCPServer.html#a4cbd91a659e3c3797637fa2bf17cbebe", null ],
+    [ "start", "classCppMcpServer_1_1MCPServer.html#ad3b0e11e846d9ac6740527d81a99026f", null ],
+    [ "stop", "classCppMcpServer_1_1MCPServer.html#a2e2d0fb463b7ab8e56ed1c0e172e3e42", null ],
+    [ "unregisterExperimentalCapability", "classCppMcpServer_1_1MCPServer.html#a1e0f6d17f9cf2ddd91c24802660a6b13", null ],
+    [ "unregisterObject", "classCppMcpServer_1_1MCPServer.html#a6b3a6f9147eebebf11f771e41c7cf9a6", null ],
+    [ "impl_", "classCppMcpServer_1_1MCPServer.html#a3084fbb5c25770691d0b0ffc6fd0c28e", null ]
+];

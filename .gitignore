@@ -1,0 +1,46 @@
+# CMake
+/build/
+**/build/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Object files and libraries
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# IDEs and Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs / temp
+*.log
+*.pid
+*.tmp
+*.out
+
+# Executables
+mcp_bash_server
+mcp_test_server
+mcp_test_client
+
+# Build artifacts
+/out/
+/bin/
+/lib/
+server.log

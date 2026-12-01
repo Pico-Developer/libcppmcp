@@ -1,0 +1,45 @@
+var MRTR_8h =
+[
+    [ "CppMcp::CreateMessageParams", "structCppMcp_1_1CreateMessageParams.html", "structCppMcp_1_1CreateMessageParams" ],
+    [ "CppMcp::CreateMessageRequest", "structCppMcp_1_1CreateMessageRequest.html", "structCppMcp_1_1CreateMessageRequest" ],
+    [ "CppMcp::CreateMessageResult", "structCppMcp_1_1CreateMessageResult.html", "structCppMcp_1_1CreateMessageResult" ],
+    [ "CppMcp::CustomInputRequest", "structCppMcp_1_1CustomInputRequest.html", "structCppMcp_1_1CustomInputRequest" ],
+    [ "CppMcp::ElicitRequest", "structCppMcp_1_1ElicitRequest.html", "structCppMcp_1_1ElicitRequest" ],
+    [ "CppMcp::ElicitResult", "structCppMcp_1_1ElicitResult.html", "structCppMcp_1_1ElicitResult" ],
+    [ "CppMcp::InputRequest", "structCppMcp_1_1InputRequest.html", "structCppMcp_1_1InputRequest" ],
+    [ "CppMcp::InputRequiredResult", "structCppMcp_1_1InputRequiredResult.html", "structCppMcp_1_1InputRequiredResult" ],
+    [ "CppMcp::InputResponse", "structCppMcp_1_1InputResponse.html", "structCppMcp_1_1InputResponse" ],
+    [ "CppMcp::ListRootsRequest", "structCppMcp_1_1ListRootsRequest.html", "structCppMcp_1_1ListRootsRequest" ],
+    [ "CppMcp::ListRootsResult", "structCppMcp_1_1ListRootsResult.html", "structCppMcp_1_1ListRootsResult" ],
+    [ "CppMcp::ModelHint", "structCppMcp_1_1ModelHint.html", "structCppMcp_1_1ModelHint" ],
+    [ "CppMcp::ModelPreferences", "structCppMcp_1_1ModelPreferences.html", "structCppMcp_1_1ModelPreferences" ],
+    [ "CppMcp::Root", "structCppMcp_1_1Root.html", "structCppMcp_1_1Root" ],
+    [ "CppMcp::SamplingContent", "structCppMcp_1_1SamplingContent.html", "structCppMcp_1_1SamplingContent" ],
+    [ "CppMcp::SamplingMessage", "structCppMcp_1_1SamplingMessage.html", "structCppMcp_1_1SamplingMessage" ],
+    [ "CppMcp::Task", "structCppMcp_1_1Task.html", "structCppMcp_1_1Task" ],
+    [ "CppMcp::ToolResultContent", "structCppMcp_1_1ToolResultContent.html", "structCppMcp_1_1ToolResultContent" ],
+    [ "CppMcp::ToolUseContent", "structCppMcp_1_1ToolUseContent.html", "structCppMcp_1_1ToolUseContent" ],
+    [ "CppMcp::ElicitationValue", "namespaceCppMcp.html#a3a9923504f081bb554d31aec29620623", null ],
+    [ "CppMcp::SamplingToolChoice", "namespaceCppMcp.html#ab5827e79e5385ecd6d81ed18e433223f", [
+      [ "CppMcp::SamplingToolChoice::Auto", "namespaceCppMcp.html#ab5827e79e5385ecd6d81ed18e433223fa06b9281e396db002010bde1de57262eb", null ],
+      [ "CppMcp::SamplingToolChoice::Required", "namespaceCppMcp.html#ab5827e79e5385ecd6d81ed18e433223fab651efdb98a5d6bd2b3935d0c3f4a5e2", null ],
+      [ "CppMcp::SamplingToolChoice::None", "namespaceCppMcp.html#ab5827e79e5385ecd6d81ed18e433223fa6adf97f83acf6453d4a6a4b1070f3754", null ]
+    ] ],
+    [ "CppMcp::TaskStatus", "namespaceCppMcp.html#ade5021a4d4377d93fcdb09716cd57de5", [
+      [ "CppMcp::TaskStatus::Working", "namespaceCppMcp.html#ade5021a4d4377d93fcdb09716cd57de5a829eadc8e29caab50cc26bc6a451a1f1", null ],
+      [ "CppMcp::TaskStatus::InputRequired", "namespaceCppMcp.html#ade5021a4d4377d93fcdb09716cd57de5ada7e85d579136ba0405d6dea76f6b06b", null ],
+      [ "CppMcp::TaskStatus::Completed", "namespaceCppMcp.html#ade5021a4d4377d93fcdb09716cd57de5a07ca5050e697392c9ed47e6453f1453f", null ],
+      [ "CppMcp::TaskStatus::Failed", "namespaceCppMcp.html#ade5021a4d4377d93fcdb09716cd57de5ad7c8c85bf79bbe1b7188497c32c3b0ca", null ],
+      [ "CppMcp::TaskStatus::Cancelled", "namespaceCppMcp.html#ade5021a4d4377d93fcdb09716cd57de5aa149e85a44aeec9140e92733d9ed694e", null ]
+    ] ],
+    [ "CppMcp::addSamplingInputRequest", "namespaceCppMcp.html#a641bb11b3f7c4849156e9d0faaa7bb27", null ],
+    [ "CppMcp::makeElicitationInputRequest", "namespaceCppMcp.html#a06d7f9db2f1c48a5ce321e34c93f5c2c", null ],
+    [ "CppMcp::makeRootsInputRequest", "namespaceCppMcp.html#a14758bffb77a42c983ef922507681241", null ],
+    [ "CppMcp::makeSamplingInputRequest", "namespaceCppMcp.html#a6613d90caed5b5a5b15cc58436766b0f", null ],
+    [ "CppMcp::parseCreateMessageResult", "namespaceCppMcp.html#afcf56ae5a4da08e9093984931e7e1792", null ],
+    [ "CppMcp::parseElicitResult", "namespaceCppMcp.html#ab1f7d536bce420c848a381c985029ecd", null ],
+    [ "CppMcp::parseListRootsResult", "namespaceCppMcp.html#aada31485035ccfac61008950fb549745", null ],
+    [ "CppMcp::requestElicitation", "namespaceCppMcp.html#a84ec339468021940dd10581f2edd7eb4", null ],
+    [ "CppMcp::requestRoots", "namespaceCppMcp.html#a66e2f040dd8cc769015f744634ae3fe8", null ],
+    [ "CppMcp::requestSampling", "namespaceCppMcp.html#a21a8c74429518907a8b7b6f426b2ad30", null ]
+];

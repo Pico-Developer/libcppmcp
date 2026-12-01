@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['parameter_0',['parameter',['../structCppMcpServer_1_1OAuth_1_1OAuthParameterScopeRule.html#ace35d375c498c524a3ef35830f76798c',1,'CppMcpServer::OAuth::OAuthParameterScopeRule']]],
+  ['parameter_5fscopes_1',['parameter_scopes',['../structCppMcpServer_1_1OAuth_1_1OAuthConfig.html#a1c9ad2514f6c43952bf150acb9b05b35',1,'CppMcpServer::OAuth::OAuthConfig']]],
+  ['params_2',['params',['../structCppMcp_1_1CreateMessageRequest.html#afae822827035926e9a45d2e4c0ae4849',1,'CppMcp::CreateMessageRequest']]],
+  ['params_5fjsonobj_3',['params_jsonObj',['../structCppMcp_1_1CustomInputRequest.html#a86cca679e876895782d65e1aa00ed979',1,'CppMcp::CustomInputRequest']]],
+  ['path_4',['path',['../structCppMcpServer_1_1AuthContext.html#af15c60f7eb46cfc419334a33cdc52656',1,'CppMcpServer::AuthContext']]],
+  ['payload_5fjsonval_5',['payload_jsonval',['../structCppMcpServer_1_1AuthContext.html#a542dea85665ad4142f36eae95e33a08c',1,'CppMcpServer::AuthContext']]],
+  ['pollintervalms_6',['pollIntervalMs',['../structCppMcp_1_1Task.html#aa6182176b7c555cbd940568dbaf28983',1,'CppMcp::Task']]],
+  ['port_7',['port',['../structCppMcpServer_1_1ServerCreateInfo.html#ad48bea24aa6306f5995b250f0cdada4f',1,'CppMcpServer::ServerCreateInfo']]],
+  ['prefix_5fmatch_8',['prefix_match',['../structCppMcpServer_1_1OAuth_1_1OAuthParameterScopeRule.html#accadcda29d6fbe26b62f10052c629ca7',1,'CppMcpServer::OAuth::OAuthParameterScopeRule']]],
+  ['principal_9',['principal',['../structCppMcp_1_1InputContext.html#a2ea7fc561a74ff582d4768854d8d93e7',1,'CppMcp::InputContext::principal'],['../structCppMcpServer_1_1RequestContext.html#ab8508681fe0c9cb457f730e8977e872d',1,'CppMcpServer::RequestContext::principal'],['../structCppMcpServer_1_1RateLimitRequest.html#a2ff84227bf9f2912a4176bce43b38537',1,'CppMcpServer::RateLimitRequest::principal'],['../structCppMcpServer_1_1RequestStateBinding.html#a87a661e5ef0739997c92a6efb96c9725',1,'CppMcpServer::RequestStateBinding::principal'],['../structCppMcpServer_1_1AuthenticationResult.html#aa54e7e81089b672bc09f7624b540dc82',1,'CppMcpServer::AuthenticationResult::principal']]],
+  ['priority_10',['priority',['../structCppMcp_1_1Annotations.html#a254c8bf84312d3e9b246e43c7e398058',1,'CppMcp::Annotations']]],
+  ['progress_11',['progress',['../structCppMcp_1_1ProgressNotification.html#a23d6d912ee17fe03011dab94e1e28c07',1,'CppMcp::ProgressNotification']]],
+  ['progresstoken_12',['progressToken',['../structCppMcp_1_1InputContext.html#a56999dd49ac3eba9f2f824e00f6ee665',1,'CppMcp::InputContext::progressToken'],['../structCppMcpServer_1_1RequestContext.html#ae370126bf35eadc4b3d5053c4133d70f',1,'CppMcpServer::RequestContext::progressToken']]],
+  ['prompt_5fscopes_13',['prompt_scopes',['../structCppMcpServer_1_1OAuth_1_1OAuthConfig.html#aabcb9dda4f7957f9aea632eadf41e970',1,'CppMcpServer::OAuth::OAuthConfig']]],
+  ['prompts_14',['prompts',['../structCppMcp_1_1ServerCapabilities.html#a651b95c63c6a5e00442a0133eb7ad797',1,'CppMcp::ServerCapabilities::prompts'],['../structCppMcp_1_1ListPromptsResult.html#a43f6c7a89ad4a6eb086e8967665e6121',1,'CppMcp::ListPromptsResult::prompts']]],
+  ['promptslistchanged_15',['promptsListChanged',['../structCppMcp_1_1SubscriptionFilter.html#a84fcc932de0abf45f6235be6151d147f',1,'CppMcp::SubscriptionFilter']]],
+  ['protectedresourcemetadata_5fjsonobj_16',['protectedResourceMetadata_jsonObj',['../structCppMcpServer_1_1Transport_1_1Binding.html#aa35d30a74d37bd3d7fba1a6e10ce4e03',1,'CppMcpServer::Transport::Binding']]],
+  ['protocol_5fversion_17',['protocol_version',['../structCppMcpServer_1_1RequestStateBinding.html#a6d2ce852be4d54a847914996a3b21a6d',1,'CppMcpServer::RequestStateBinding::protocol_version'],['../structCppMcpServer_1_1AuthContext.html#ae87e96a33fc22aaaf1f95adf85f27abb',1,'CppMcpServer::AuthContext::protocol_version']]],
+  ['protocolversion_18',['protocolVersion',['../structCppMcpClient_1_1ClientCreateInfo.html#a69a46a8f2d793df9ec7eb72a1c529a8a',1,'CppMcpClient::ClientCreateInfo::protocolVersion'],['../structCppMcpServer_1_1RequestContext.html#aafd4339172c5c136325edfab49a6ddd3',1,'CppMcpServer::RequestContext::protocolVersion']]]
+];

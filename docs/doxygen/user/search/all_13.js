@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['unbind_0',['unbind',['../classCppMcpServer_1_1Transport.html#a54c775978c8932b69d2e332ef181f58f',1,'CppMcpServer::Transport']]],
+  ['unregisterexperimentalcapability_1',['unregisterExperimentalCapability',['../classCppMcpServer_1_1MCPServer.html#a1e0f6d17f9cf2ddd91c24802660a6b13',1,'CppMcpServer::MCPServer']]],
+  ['unregisterobject_2',['unregisterObject',['../classCppMcpServer_1_1MCPServer.html#a6b3a6f9147eebebf11f771e41c7cf9a6',1,'CppMcpServer::MCPServer']]],
+  ['unsignedintegermember_3',['unsignedIntegerMember',['../namespaceCppMcp_1_1JsonHelper.html#ae0764a6ad90fe81e6697c903ed9fcb56',1,'CppMcp::JsonHelper']]],
+  ['unsupportedprotocolversion_4',['UnsupportedProtocolVersion',['../namespaceCppMcp.html#a50523022d2adabbc87a638cf5caa4132afb626a076fbe74b96622376c090f4954',1,'CppMcp']]],
+  ['updatetask_5',['updateTask',['../classCppMcpClient_1_1MCPClient.html#aff1815d7b581c843a733df9e45686cd1',1,'CppMcpClient::MCPClient']]],
+  ['updatetooldefinitions_6',['updateToolDefinitions',['../classCppMcpClient_1_1Transport.html#accee4d1e7202f9b758fe01802e3936fd',1,'CppMcpClient::Transport']]],
+  ['uri_7',['uri',['../structCppMcp_1_1TextResourceContents.html#a0606cff31274e7bf998f38edf4f00281',1,'CppMcp::TextResourceContents::uri'],['../structCppMcp_1_1BlobResourceContents.html#a55127883ffef2250b9c20d50abfd8ade',1,'CppMcp::BlobResourceContents::uri'],['../structCppMcp_1_1ResourceLink.html#ac5108a63e9f2b6991c3b6b7da1255faa',1,'CppMcp::ResourceLink::uri'],['../structCppMcp_1_1ResourceDefinition.html#a6807d93b7e4f97455a4e903776aa079d',1,'CppMcp::ResourceDefinition::uri'],['../structCppMcp_1_1Root.html#a72513952da4316123697b029d77141fb',1,'CppMcp::Root::uri'],['../structCppMcpServer_1_1Resource_1_1Params.html#aae33940878f2ea362165f05ed0830cf7',1,'CppMcpServer::Resource::Params::uri'],['../structCppMcpServer_1_1AuthContext.html#a3dc0329706c58debae3d56db61b387b2',1,'CppMcpServer::AuthContext::uri']]],
+  ['uris_8',['uris',['../namespaceCppMcpClient_1_1ResourcesEventHelper.html#a5acf2d80a51e5a33d58e9e33b1420c2b',1,'CppMcpClient::ResourcesEventHelper']]],
+  ['uritemplate_9',['uriTemplate',['../structCppMcp_1_1ResourceTemplateDefinition.html#aa57777157f7ff971a361d9e862e7743e',1,'CppMcp::ResourceTemplateDefinition::uriTemplate'],['../structCppMcpServer_1_1ResourceTemplate_1_1Params.html#ad117daae00499fa1d1ae2077ac67203d',1,'CppMcpServer::ResourceTemplate::Params::uriTemplate']]],
+  ['uritemplates_10',['uriTemplates',['../namespaceCppMcpClient_1_1ResourcesEventHelper.html#a151fabacf9d78145d118d0712daa1950',1,'CppMcpClient::ResourcesEventHelper']]],
+  ['url_11',['Url',['../namespaceCppMcp.html#a14bf6917d97db8d43d8061b5ea5f377ea02a3a357710cc2a5dfdfb74ed012fb59',1,'CppMcp']]],
+  ['url_12',['url',['../structCppMcp_1_1ElicitRequest.html#a742c1728690c3a90df5fcf53cd698276',1,'CppMcp::ElicitRequest']]],
+  ['url_5fjsonobj_13',['url_jsonObj',['../structCppMcp_1_1ClientElicitationCapabilities.html#ab8d516235a2cf28eb5a1d2282e86154e',1,'CppMcp::ClientElicitationCapabilities']]],
+  ['user_14',['User',['../namespaceCppMcp.html#a71531444f3cf52eb445d0eb1a7f1c218a8f9bfe9d1345237cb3b2b205864da075',1,'CppMcp']]],
+  ['userdata_15',['userData',['../structCppMcpClient_1_1ClientEvent.html#a8d50ada7972f46a2c7cb7f3cca3b26e2',1,'CppMcpClient::ClientEvent']]]
+];

@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['ready_0',['Ready',['../classCppMcpServer_1_1MCPServer_1_1Impl.html#a42c93c945a85191c54c39770bfe4a550ae7d31fc0602fb2ede144d18cdffd816b',1,'CppMcpServer::MCPServer::Impl']]],
+  ['reject_1',['Reject',['../classCppMcpServer_1_1Transport.html#a4d10b30121563cd26a1656508e6e6f22ad98ac12774fca5c3cbaffe276840c55f',1,'CppMcpServer::Transport']]],
+  ['rejectwitherror_2',['RejectWithError',['../classCppMcpServer_1_1McpWireProtocol.html#a694968bd02b17a3eabc195bc77cce72aa41d4b6577b3c5470fc77d22d1f770abc',1,'CppMcpServer::McpWireProtocol']]],
+  ['request_3',['Request',['../classCppMcpServer_1_1McpWireProtocol.html#a81eb45fbf1252a58122e5d08e73f355aa15c2d85f1fae22a3c3a0594510a1f611',1,'CppMcpServer::McpWireProtocol']]],
+  ['requestcancelled_4',['RequestCancelled',['../namespaceCppMcpClient.html#a43ee18651fa74677debbfc2828b7e0f9a40f07a96a26ddc298439934bd214e540',1,'CppMcpClient']]],
+  ['requestcompleted_5',['RequestCompleted',['../namespaceCppMcpClient.html#a43ee18651fa74677debbfc2828b7e0f9a3982e3ca668a674afbd41558495a2b6b',1,'CppMcpClient']]],
+  ['requestfailed_6',['RequestFailed',['../namespaceCppMcpClient.html#a43ee18651fa74677debbfc2828b7e0f9a16776a607b5d629c58d164bd2b8e99ab',1,'CppMcpClient']]],
+  ['requestheaderfieldstoolarge_7',['RequestHeaderFieldsTooLarge',['../namespaceCppMcp.html#a8c5276ccb2a38b72b5b1566614f13123a01d50823ab04e988e893bc17c2d55f24',1,'CppMcp']]],
+  ['requesttimedout_8',['RequestTimedOut',['../namespaceCppMcpClient.html#a43ee18651fa74677debbfc2828b7e0f9aa48a571797720fca076c571368fb2e03',1,'CppMcpClient']]],
+  ['required_9',['Required',['../namespaceCppMcp.html#af75d4d49989a4406bee707ee984e4e70ab651efdb98a5d6bd2b3935d0c3f4a5e2',1,'CppMcp::Required'],['../namespaceCppMcp.html#ab5827e79e5385ecd6d81ed18e433223fab651efdb98a5d6bd2b3935d0c3f4a5e2',1,'CppMcp::Required']]],
+  ['resource_10',['Resource',['../namespaceCppMcp.html#ae9aa5a4cdbc4b45658d71c4ed42ede43abe8545ae7ab0276e15898aae7acfbd7a',1,'CppMcp::Resource'],['../namespaceCppMcp.html#a0365430cc2b886bdc9514f53a27e3b31abe8545ae7ab0276e15898aae7acfbd7a',1,'CppMcp::Resource']]],
+  ['resourcelink_11',['ResourceLink',['../namespaceCppMcp.html#ae9aa5a4cdbc4b45658d71c4ed42ede43a37d75ffd84fd21936d8ec115ca6ed8ca',1,'CppMcp']]],
+  ['resourceslist_12',['ResourcesList',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689a1dfaf35699aa6a4803673f0fc7434eab',1,'CppMcp']]],
+  ['resourceslistchanged_13',['ResourcesListChanged',['../namespaceCppMcpClient.html#a43ee18651fa74677debbfc2828b7e0f9a26bf37b99775efe2c416ff61c7ae41bd',1,'CppMcpClient']]],
+  ['resourcesread_14',['ResourcesRead',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689adfb0ca71f740744c9cbabe84e334dd1d',1,'CppMcp']]],
+  ['resourcestemplateslist_15',['ResourcesTemplatesList',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689a4d4efb2ade416e76448bfbb11eddcae0',1,'CppMcp']]],
+  ['resourceupdated_16',['ResourceUpdated',['../namespaceCppMcpClient.html#a43ee18651fa74677debbfc2828b7e0f9ab3910f41062f513ed69f9b498349c150',1,'CppMcpClient']]],
+  ['response_17',['Response',['../classCppMcpServer_1_1McpWireProtocol.html#a81eb45fbf1252a58122e5d08e73f355aad64ed3e9c10229648e069f56e32f4c8e',1,'CppMcpServer::McpWireProtocol']]],
+  ['rootslist_18',['RootsList',['../namespaceCppMcp.html#a6eb8d2d93539e5df83aa90ecc31a0689a7c53f6fd88b68ff6a1f5abb24a57e559',1,'CppMcp']]],
+  ['rootsrequest_19',['RootsRequest',['../namespaceCppMcpClient.html#a43ee18651fa74677debbfc2828b7e0f9a819dbc822cbec0c5c684052dda95e6fa',1,'CppMcpClient']]],
+  ['running_20',['Running',['../classCppMcpServer_1_1MCPServer_1_1Impl.html#a42c93c945a85191c54c39770bfe4a550a5bda814c4aedb126839228f1a3d92f09',1,'CppMcpServer::MCPServer::Impl']]]
+];

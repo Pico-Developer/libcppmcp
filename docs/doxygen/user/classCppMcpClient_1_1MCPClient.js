@@ -1,0 +1,25 @@
+var classCppMcpClient_1_1MCPClient =
+[
+    [ "MCPClient", "classCppMcpClient_1_1MCPClient.html#a1fb06f4fbf9a173a1f45aaaf09359980", null ],
+    [ "~MCPClient", "classCppMcpClient_1_1MCPClient.html#a0318b39713f9d4ceb13e791aed130bb1", null ],
+    [ "call", "classCppMcpClient_1_1MCPClient.html#a718836c63abc0c2858888a1b7444d328", null ],
+    [ "callTool", "classCppMcpClient_1_1MCPClient.html#ae63871bcf8a760cdd0fc0edbe15b45ca", null ],
+    [ "cancel", "classCppMcpClient_1_1MCPClient.html#ae6c688d4d22fc7c72e71501980929d89", null ],
+    [ "cancelTask", "classCppMcpClient_1_1MCPClient.html#a2db8d6a5fd492fd1801071bc39b24ba4", null ],
+    [ "complete", "classCppMcpClient_1_1MCPClient.html#af7b2565cf3927806b898fd9c9c5a45d2", null ],
+    [ "discover", "classCppMcpClient_1_1MCPClient.html#abafaa03366058205f7130dee287b5f71", null ],
+    [ "getPrompt", "classCppMcpClient_1_1MCPClient.html#ae335b296d8f15d7d95592300931bfc7b", null ],
+    [ "getTask", "classCppMcpClient_1_1MCPClient.html#aeb99842a3ad7323606dd6f59a0bf2e4c", null ],
+    [ "listen", "classCppMcpClient_1_1MCPClient.html#a7b35950a36235991040d4b3ca582d023", null ],
+    [ "listPrompts", "classCppMcpClient_1_1MCPClient.html#a6c68f4f8e12185da1fb205ae543d88d8", null ],
+    [ "listResources", "classCppMcpClient_1_1MCPClient.html#a0ff40ee1b33242e7c9210a7eab16019d", null ],
+    [ "listResourceTemplates", "classCppMcpClient_1_1MCPClient.html#ac0f85a76287c27067d62e2e40665c1be", null ],
+    [ "listTools", "classCppMcpClient_1_1MCPClient.html#ada3ecd160ca496a5a449aad933be86b8", null ],
+    [ "notify", "classCppMcpClient_1_1MCPClient.html#ab5aa9d6889d4e1e13485e998e51c7d0f", null ],
+    [ "provideInput", "classCppMcpClient_1_1MCPClient.html#a081cfeb13fbb0801a795d7ad08142e7c", null ],
+    [ "readResource", "classCppMcpClient_1_1MCPClient.html#a5539fa4ae8e39841afc624289aa70691", null ],
+    [ "rejectInput", "classCppMcpClient_1_1MCPClient.html#a07aba89c943cd9ac83154e698054a340", null ],
+    [ "start", "classCppMcpClient_1_1MCPClient.html#a57796f15e3c5e1ca417d6e71be60e0f0", null ],
+    [ "stop", "classCppMcpClient_1_1MCPClient.html#a673af63b4ff2ec8537b4559ea6f67b12", null ],
+    [ "updateTask", "classCppMcpClient_1_1MCPClient.html#aff1815d7b581c843a733df9e45686cd1", null ]
+];

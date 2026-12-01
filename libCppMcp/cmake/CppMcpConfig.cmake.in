@@ -1,0 +1,14 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/../OpenSSL/OpenSSLConfig.cmake")
+  find_dependency(OpenSSL 3 CONFIG REQUIRED)
+else()
+  find_dependency(OpenSSL REQUIRED COMPONENTS Crypto)
+endif()
+find_dependency(Poco CONFIG REQUIRED COMPONENTS Net NetSSL Crypto Foundation)
+
+include("${CMAKE_CURRENT_LIST_DIR}/CppMcpTargets.cmake")
+
+check_required_components(CppMcp)

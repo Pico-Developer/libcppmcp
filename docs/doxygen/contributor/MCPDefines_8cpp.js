@@ -1,0 +1,26 @@
+var MCPDefines_8cpp =
+[
+    [ "CppMcp::base64Decode", "namespaceCppMcp.html#a090e815ca61c1fb79c0d75a9bf930010", null ],
+    [ "CppMcp::base64Encode", "namespaceCppMcp.html#a555d4869940952eb2dc72ab2a5848c65", null ],
+    [ "CppMcp::base64UrlDecode", "namespaceCppMcp.html#a96d26893b6e9e566dcbf15146bc44b28", null ],
+    [ "CppMcp::base64UrlEncode", "namespaceCppMcp.html#a31565799591573dbe794091b9c9c8918", null ],
+    [ "CppMcp::isSupportedMcpProtocolVersion", "namespaceCppMcp.html#a1d25523e866fc96a944aa57bf55f8ba5", null ],
+    [ "CppMcp::isValidLogLevel", "namespaceCppMcp.html#a818415455a72eb7dbb73a3f9680e633d", null ],
+    [ "CppMcp::parseCompletionRefKind", "namespaceCppMcp.html#a3b0eb8abc9424e7bfd136dbbbecba50d", null ],
+    [ "CppMcp::parseContentType", "namespaceCppMcp.html#abe355c32c3147233c4d50e38e3d0737a", null ],
+    [ "CppMcp::parseElicitationAction", "namespaceCppMcp.html#a1b89b8d67b3b8c091e652a77bda961b7", null ],
+    [ "CppMcp::parseElicitationMode", "namespaceCppMcp.html#a5afa571c1f9e06663992ddd9af24707b", null ],
+    [ "CppMcp::parseLogLevel", "namespaceCppMcp.html#a05106b72b8716d1b99448bd2984eb429", null ],
+    [ "CppMcp::parseMessageRole", "namespaceCppMcp.html#a51c3c877fd3e166fc497dad28e1db215", null ],
+    [ "CppMcp::parseTaskSupport", "namespaceCppMcp.html#aff84dd62166aa12f564443d6cf31711e", null ],
+    [ "CppMcp::toInt", "namespaceCppMcp.html#a86d3461033b7b5f9feeaefa0d4016724", null ],
+    [ "CppMcp::toInt", "namespaceCppMcp.html#aa2504cad5c2dd2a775c89eb468ed4e0b", null ],
+    [ "CppMcp::toString", "namespaceCppMcp.html#a19adc8b924823516cd8205edf694ddc6", null ],
+    [ "CppMcp::toString", "namespaceCppMcp.html#a9d79c8897e249e508c8205582ed3253d", null ],
+    [ "CppMcp::toString", "namespaceCppMcp.html#a5ac0ca230492c8356abbded1b943645f", null ],
+    [ "CppMcp::toString", "namespaceCppMcp.html#aa84f6e70dc7dc443819de98c8062d86f", null ],
+    [ "CppMcp::toString", "namespaceCppMcp.html#a15a33dcb28508622e7f33fad5f2df9e5", null ],
+    [ "CppMcp::toString", "namespaceCppMcp.html#af454d43a350cc9d34bde20666f6028a2", null ],
+    [ "CppMcp::toString", "namespaceCppMcp.html#a3b624e598cbd269131eea6048081219c", null ],
+    [ "CppMcp::toString", "namespaceCppMcp.html#a00401c258528779d79e0d4f856572dd5", null ]
+];

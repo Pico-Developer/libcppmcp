@@ -1,0 +1,30 @@
+---
+Language: Cpp
+BasedOnStyle: Google
+
+# Google style already implies 2-space indent, an 80-column limit, attached
+# braces, and regrouped includes. This project uses `Type *ptr` /
+# `const Type &ref`, so pin pointer/reference alignment to the right rather than
+# Google's left default.
+PointerAlignment: Right
+ReferenceAlignment: Pointer
+DerivePointerAlignment: false
+
+# Includes: private implementation headers, public project headers, local
+# project headers, then external/system includes. Layered on top of Google's
+# regrouping so project layers stay visually separated.
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^"private/'
+    Priority: 1
+  - Regex: '^"(server|client|common)/'
+    Priority: 2
+  - Regex: '^"[A-Za-z0-9_./-]+\.h"$'
+    Priority: 3
+  # bcrypt.h depends on Win32 types declared by windows.h. Keep it in a later
+  # system-header group so automatic formatting preserves the required order.
+  - Regex: '^<bcrypt\.h>$'
+    Priority: 5
+  - Regex: '^<'
+    Priority: 4
+...

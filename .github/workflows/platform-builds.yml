@@ -1,0 +1,235 @@
+name: Platform Builds
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install style and build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            clang-format clang-tidy clang-tools \
+            cmake libpoco-dev libssl-dev ninja-build
+      - name: Enforce formatting and conventions
+        run: ./check_style.sh
+
+  desktop:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install dependencies on Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            doxygen libpoco-dev libssl-dev ninja-build python3-pytest
+      - name: Install dependencies on macOS
+        if: runner.os == 'macOS'
+        run: brew install cmake doxygen ninja poco openssl@3
+      - name: Build
+        env:
+          # Promote first-party compiler warnings to errors in CI only, so a
+          # new local/consumer compiler diagnostic never breaks their build.
+          CPPMCP_WERROR: "ON"
+        run: ./build.sh --release-only --skip-style ${{ runner.os == 'Linux' && 'linux' || 'macos' }}
+      - name: Run C++ self-tests
+        run: |
+          platform=${{ runner.os == 'Linux' && 'linux' || 'macos' }}
+          arch=${{ runner.arch == 'ARM64' && 'arm64' || 'x64' }}
+          ./out/${platform}/${arch}/release/bin/mcp_test_server --selftest
+          ./out/${platform}/${arch}/release/bin/mcp_test_client --selftest
+      - name: Run child-process stdio integration
+        run: |
+          platform=${{ runner.os == 'Linux' && 'linux' || 'macos' }}
+          arch=${{ runner.arch == 'ARM64' && 'arm64' || 'x64' }}
+          ./out/${platform}/${arch}/release/bin/mcp_test_client \
+            --stdio \
+            --server-bin ./out/${platform}/${arch}/release/bin/mcp_test_server \
+            --suite testMcpServer
+      - name: Check out authoritative MCP specification
+        if: runner.os == 'Linux'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: modelcontextprotocol/modelcontextprotocol
+          ref: fc28315bb1eb362129ab27e85f2b65ca63f2fa30
+          path: modelcontextprotocol
+      - name: Run schema-backed protocol suite
+        if: runner.os == 'Linux'
+        env:
+          MCP_SPEC_ROOT: ${{ github.workspace }}/modelcontextprotocol
+          MCP_TEST_SERVER_BIN: ${{ github.workspace }}/out/linux/x64/release/bin/mcp_test_server
+          MCP_TEST_CLIENT_BIN: ${{ github.workspace }}/out/linux/x64/release/bin/mcp_test_client
+          MCP_BASH_SERVER_BIN: ${{ github.workspace }}/out/linux/x64/release/bin/mcp_bash_server
+          MCP_SCHEMA_VALIDATOR_BIN: ${{ github.workspace }}/out/linux/x64/release/bin/mcp_schema_validator
+        run: python3 -m pytest -q tests/python
+
+  sanitizers:
+    # AddressSanitizer + UndefinedBehaviorSanitizer build. The library's
+    # concurrency (thread pools, atomics, registries) and transport framing are
+    # where lifetime and UB bugs hide; this job runs the existing C++ self-tests
+    # and the child-process stdio integration under both sanitizers.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake libpoco-dev libssl-dev ninja-build
+      - name: Configure with ASan + UBSan
+        run: |
+          cmake -S . -B build/asan -G Ninja \
+            -DCMAKE_BUILD_TYPE=Debug \
+            -DCPPMCP_BUILD_PROFILE=all \
+            -DCPPMCP_WERROR=ON \
+            -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer" \
+            -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=address,undefined"
+      - name: Build
+        run: cmake --build build/asan --parallel
+      - name: Run C++ self-tests under sanitizers
+        env:
+          # halt_on_error keeps ASan from continuing past the first fault;
+          # UBSan is already fatal via -fno-sanitize-recover above.
+          ASAN_OPTIONS: halt_on_error=1:abort_on_error=1:detect_leaks=1
+          UBSAN_OPTIONS: print_stacktrace=1
+        run: |
+          ./build/asan/testMcpServer/mcp_test_server --selftest
+          ./build/asan/testMcpClient/mcp_test_client --selftest
+      - name: Run child-process stdio integration under sanitizers
+        env:
+          ASAN_OPTIONS: halt_on_error=1:abort_on_error=1:detect_leaks=1
+          UBSAN_OPTIONS: print_stacktrace=1
+        run: |
+          ./build/asan/testMcpClient/mcp_test_client \
+            --stdio \
+            --server-bin ./build/asan/testMcpServer/mcp_test_server \
+            --suite testMcpServer
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: lukka/run-vcpkg@5e0cab206a5ea620130caf672fce3e4a6b5666a1 # v11.5
+        with:
+          vcpkgJsonGlob: vcpkg.json
+      - name: Configure and build
+        shell: pwsh
+        run: |
+          cmake -S . -B build/windows `
+            -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" `
+            -DCPPMCP_BUILD_PROFILE=all
+          cmake --build build/windows --config Release --parallel
+      - name: Run C++ self-tests
+        shell: pwsh
+        run: |
+          .\build\windows\testMcpServer\Release\mcp_test_server.exe --selftest
+          .\build\windows\testMcpClient\Release\mcp_test_client.exe --selftest
+      - name: Run Win32 child-process stdio integration
+        shell: pwsh
+        run: |
+          .\build\windows\testMcpClient\Release\mcp_test_client.exe `
+            --stdio `
+            --server-bin "$PWD\build\windows\testMcpServer\Release\mcp_test_server.exe" `
+            --suite testMcpServer
+      - name: Lint Windows translation units
+        shell: pwsh
+        run: |
+          cmake -S . -B build/windows-tidy -G Ninja `
+            -DCMAKE_BUILD_TYPE=Debug `
+            -DCMAKE_CXX_COMPILER=clang-cl `
+            -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" `
+            -DCMAKE_EXPORT_COMPILE_COMMANDS=ON `
+            -DCPPMCP_BUILD_PROFILE=all
+          $clangTidy = (Get-Command clang-tidy -ErrorAction Stop).Source
+          $root = $PWD.Path
+          $database = Join-Path $root "build/windows-tidy"
+          $config = Join-Path $root ".clang-tidy"
+          $files = Get-Content (Join-Path $database "compile_commands.json") |
+            ConvertFrom-Json |
+            ForEach-Object { $_.file } |
+            Sort-Object -Unique
+          $failures = $files | ForEach-Object -Parallel {
+            $file = $_
+            & $using:clangTidy `
+                -p $using:database `
+                "--config-file=$using:config" `
+                "--warnings-as-errors=*" `
+                --quiet `
+                $file 2>&1 |
+              ForEach-Object { Write-Host $_ }
+            if ($LASTEXITCODE -ne 0) {
+              $file
+            }
+          } -ThrottleLimit 8
+          if ($failures) {
+            throw "clang-tidy failed for: $($failures -join ', ')"
+          }
+      - name: Validate installed package
+        shell: pwsh
+        run: |
+          cmake --install build/windows --config Release --prefix build/windows-install
+          cmake -S tests/cpp/package_consumer -B build/windows-consumer `
+            -DCMAKE_BUILD_TYPE=Release `
+            -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" `
+            "-DCMAKE_PREFIX_PATH=$PWD/build/windows-install"
+          cmake --build build/windows-consumer --config Release --parallel
+          .\build\windows-consumer\Release\cppmcp_package_consumer.exe
+
+  cross-linux-arm64:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake make ninja-build perl python3
+      - name: Build full Linux arm64 package with pinned dependencies
+        env:
+          CPPMCP_LINUX_ARCH: arm64
+        run: ./build.sh --install-missing --component library --release-only --skip-style linux
+      - name: Verify mandatory dependency package
+        run: |
+          test -f out/linux/arm64/release/lib/libPocoNet.a
+          test -f out/linux/arm64/release/lib/libcrypto.a
+          test -f out/linux/arm64/release/lib/cmake/Poco/PocoConfig.cmake
+          test -f out/linux/arm64/release/lib/cmake/OpenSSL/OpenSSLConfig.cmake
+
+  cross-windows-x64:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake make ninja-build perl python3
+      - name: Build Windows x64 package through the public build interface
+        run: ./build.sh --install-missing --component library --release-only --skip-style windows
+      - name: Verify mandatory package content
+        run: |
+          test -f out/windows/x64/release/lib/libCppMcp.a
+          test -f out/windows/x64/release/lib/libPocoNet.a
+          test -f out/windows/x64/release/lib/libcrypto.a
+          test -f out/windows/x64/release/lib/cmake/CppMcp/CppMcpConfig.cmake
+
+  aosp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake make ninja-build perl
+      - uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407 # v3
+      - name: Install NDK
+        run: sdkmanager "ndk;28.2.13676358"
+      - name: Build full AOSP arm64 package
+        env:
+          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/28.2.13676358
+        run: ./build.sh --component library --release-only --skip-style aosp

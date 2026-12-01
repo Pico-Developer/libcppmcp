@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['calltoolresult_0',['CallToolResult',['../structCppMcp_1_1CallToolResult.html',1,'CppMcp']]],
+  ['cancellation_1',['Cancellation',['../structCppMcpClient_1_1RequestTracker_1_1Cancellation.html',1,'CppMcpClient::RequestTracker']]],
+  ['childprocess_2',['ChildProcess',['../classCppMcp_1_1ChildProcess.html',1,'CppMcp']]],
+  ['clientcapabilities_3',['ClientCapabilities',['../structCppMcp_1_1ClientCapabilities.html',1,'CppMcp']]],
+  ['clientcreateinfo_4',['ClientCreateInfo',['../structCppMcpClient_1_1ClientCreateInfo.html',1,'CppMcpClient']]],
+  ['clientelicitationcapabilities_5',['ClientElicitationCapabilities',['../structCppMcp_1_1ClientElicitationCapabilities.html',1,'CppMcp']]],
+  ['clientevent_6',['ClientEvent',['../structCppMcpClient_1_1ClientEvent.html',1,'CppMcpClient']]],
+  ['clientsamplingcapabilities_7',['ClientSamplingCapabilities',['../structCppMcp_1_1ClientSamplingCapabilities.html',1,'CppMcp']]],
+  ['completionhandler_8',['CompletionHandler',['../classCppMcpServer_1_1CompletionHandler.html',1,'CppMcpServer']]],
+  ['completionprovider_9',['CompletionProvider',['../classCppMcpServer_1_1CompletionProvider.html',1,'CppMcpServer']]],
+  ['completionreference_10',['CompletionReference',['../structCppMcp_1_1CompletionReference.html',1,'CppMcp']]],
+  ['completionresult_11',['CompletionResult',['../structCppMcp_1_1CompletionResult.html',1,'CppMcp']]],
+  ['contentblock_12',['ContentBlock',['../structCppMcp_1_1ContentBlock.html',1,'CppMcp']]],
+  ['createmessageparams_13',['CreateMessageParams',['../structCppMcp_1_1CreateMessageParams.html',1,'CppMcp']]],
+  ['createmessagerequest_14',['CreateMessageRequest',['../structCppMcp_1_1CreateMessageRequest.html',1,'CppMcp']]],
+  ['createmessageresult_15',['CreateMessageResult',['../structCppMcp_1_1CreateMessageResult.html',1,'CppMcp']]],
+  ['custominputrequest_16',['CustomInputRequest',['../structCppMcp_1_1CustomInputRequest.html',1,'CppMcp']]]
+];

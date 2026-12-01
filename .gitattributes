@@ -1,0 +1,10 @@
+# Normalize line endings to LF for all text files. The support matrix includes
+# Windows, so this prevents CRLF churn on committed sources and text assets.
+* text=auto eol=lf
+
+# Generated Doxygen HTML/JS/CSS is committed but should not count toward the
+# repository's language statistics or clutter diffs.
+docs/doxygen/** linguist-generated
+
+# Vendored third-party license/notice text is not first-party code.
+third_party/** linguist-vendored

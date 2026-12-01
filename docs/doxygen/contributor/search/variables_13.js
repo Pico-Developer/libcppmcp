@@ -1,0 +1,10 @@
+var searchData=
+[
+  ['uri_0',['uri',['../structCppMcp_1_1TextResourceContents.html#a0606cff31274e7bf998f38edf4f00281',1,'CppMcp::TextResourceContents::uri'],['../structCppMcp_1_1BlobResourceContents.html#a55127883ffef2250b9c20d50abfd8ade',1,'CppMcp::BlobResourceContents::uri'],['../structCppMcp_1_1ResourceLink.html#ac5108a63e9f2b6991c3b6b7da1255faa',1,'CppMcp::ResourceLink::uri'],['../structCppMcp_1_1ResourceDefinition.html#a6807d93b7e4f97455a4e903776aa079d',1,'CppMcp::ResourceDefinition::uri'],['../structCppMcp_1_1Root.html#a72513952da4316123697b029d77141fb',1,'CppMcp::Root::uri'],['../structCppMcpServer_1_1Resource_1_1Params.html#aae33940878f2ea362165f05ed0830cf7',1,'CppMcpServer::Resource::Params::uri'],['../structCppMcpServer_1_1AuthContext.html#a3dc0329706c58debae3d56db61b387b2',1,'CppMcpServer::AuthContext::uri']]],
+  ['uri_5f_1',['uri_',['../classCppMcpServer_1_1Resource_1_1Impl.html#a4fbfcd0d1bcacc08794fbf641312ce16',1,'CppMcpServer::Resource::Impl']]],
+  ['uri_5ftemplate_5f_2',['uri_template_',['../classCppMcpServer_1_1ResourceTemplate_1_1Impl.html#a59b9fc9f6ccf0408da238814dff9fe9d',1,'CppMcpServer::ResourceTemplate::Impl']]],
+  ['uritemplate_3',['uriTemplate',['../structCppMcp_1_1ResourceTemplateDefinition.html#aa57777157f7ff971a361d9e862e7743e',1,'CppMcp::ResourceTemplateDefinition::uriTemplate'],['../structCppMcpServer_1_1ResourceTemplate_1_1Params.html#ad117daae00499fa1d1ae2077ac67203d',1,'CppMcpServer::ResourceTemplate::Params::uriTemplate']]],
+  ['url_4',['url',['../structCppMcp_1_1ElicitRequest.html#a742c1728690c3a90df5fcf53cd698276',1,'CppMcp::ElicitRequest']]],
+  ['url_5fjsonobj_5',['url_jsonObj',['../structCppMcp_1_1ClientElicitationCapabilities.html#ab8d516235a2cf28eb5a1d2282e86154e',1,'CppMcp::ClientElicitationCapabilities']]],
+  ['userdata_6',['userData',['../structCppMcpClient_1_1ClientEvent.html#a8d50ada7972f46a2c7cb7f3cca3b26e2',1,'CppMcpClient::ClientEvent::userData'],['../structCppMcpClient_1_1RequestTracker_1_1PendingRequest.html#a3f8299372cccbb99467a8f0351487978',1,'CppMcpClient::RequestTracker::PendingRequest::userData']]]
+];

@@ -1,0 +1,5 @@
+var examples_2bash__shell_2server_2src_2main_8cpp =
+[
+    [ "McpShellServerExample::AnalyzeOutputCompletionProvider", "classMcpShellServerExample_1_1AnalyzeOutputCompletionProvider.html", "classMcpShellServerExample_1_1AnalyzeOutputCompletionProvider" ],
+    [ "main", "examples_2bash__shell_2server_2src_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627", null ]
+];

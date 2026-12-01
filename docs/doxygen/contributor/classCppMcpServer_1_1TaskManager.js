@@ -1,0 +1,27 @@
+var classCppMcpServer_1_1TaskManager =
+[
+    [ "InputUpdate", "structCppMcpServer_1_1TaskManager_1_1InputUpdate.html", "structCppMcpServer_1_1TaskManager_1_1InputUpdate" ],
+    [ "TaskState", "structCppMcpServer_1_1TaskManager_1_1TaskState.html", "structCppMcpServer_1_1TaskManager_1_1TaskState" ],
+    [ "StatusNotifier", "classCppMcpServer_1_1TaskManager.html#a9e26ad057e9bc66e169273a5c76cdffd", null ],
+    [ "appendTaskFieldsLocked", "classCppMcpServer_1_1TaskManager.html#aa49348bd171fb611dcc5ef1fcc059e25", null ],
+    [ "cancelTask", "classCppMcpServer_1_1TaskManager.html#ad28e1729b0f9536cce7172633ea41bce", null ],
+    [ "completeTask", "classCppMcpServer_1_1TaskManager.html#ab8e0bb6e6c2b144d19daaf21eddf7321", null ],
+    [ "createToolTask", "classCppMcpServer_1_1TaskManager.html#a077ff1fa1f770babfefbd3eacb7f7880", null ],
+    [ "detailedTaskToJson", "classCppMcpServer_1_1TaskManager.html#aea66eb326b851364b13b39d7ada219b0", null ],
+    [ "failTask", "classCppMcpServer_1_1TaskManager.html#a84b2d5a07d1c65302835d2d92b37cbe2", null ],
+    [ "generateTaskId", "classCppMcpServer_1_1TaskManager.html#ab9f7311da09c0c3e74ad2a5f05d3b374", null ],
+    [ "getTask", "classCppMcpServer_1_1TaskManager.html#a84d4eb316ae352a63465a2568d7135c5", null ],
+    [ "isTerminalStatus", "classCppMcpServer_1_1TaskManager.html#adbef51b4eda72e53df5f6ad599a6fd77", null ],
+    [ "notifyStatus", "classCppMcpServer_1_1TaskManager.html#ad1e2bc8c00dc24061719731159b07134", null ],
+    [ "nowIso8601", "classCppMcpServer_1_1TaskManager.html#aece924d74798d292f5279d8c931d198f", null ],
+    [ "purgeExpiredLocked", "classCppMcpServer_1_1TaskManager.html#a6fd2ae73e6956afd5380af761e204e24", null ],
+    [ "reserveOwnerSlotLocked", "classCppMcpServer_1_1TaskManager.html#a055038290642be4704bd6934c5fae469", null ],
+    [ "setCancelCallback", "classCppMcpServer_1_1TaskManager.html#a4a37470376462a850d543643929e3137", null ],
+    [ "setInputRequired", "classCppMcpServer_1_1TaskManager.html#ad61f8577b2ebb6f2f9a76822a1c6396e", null ],
+    [ "setStatusNotifier", "classCppMcpServer_1_1TaskManager.html#a78994a900ea9a1d2a7a02a8207979e12", null ],
+    [ "submitInputResponses", "classCppMcpServer_1_1TaskManager.html#af2b1fe5548c72f87aac1cdd8d19d2417", null ],
+    [ "taskToJson", "classCppMcpServer_1_1TaskManager.html#ad52cace6117155246370d057ea0fd61f", null ],
+    [ "status_notifier_", "classCppMcpServer_1_1TaskManager.html#aeea5206c7a825a1b001faa177c5b5180", null ],
+    [ "tasks_", "classCppMcpServer_1_1TaskManager.html#a921d122095d52ba099c0bece7d4148bb", null ],
+    [ "tasks_mutex_", "classCppMcpServer_1_1TaskManager.html#a62f2f3dbb51a42d40b9dd792c10b7624", null ]
+];

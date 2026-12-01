@@ -1,0 +1,83 @@
+# Convention linting for the Google C++ Style Guide.
+#
+# Enables the google-* checks plus the readability naming enforcement the style
+# guide implies. `readability-identifier-naming` is configured so that class
+# data members MUST be private/protected and end with a trailing underscore
+# (e.g. `impl_`, `message_handler_`). Plain aggregate `struct` fields remain
+# unsuffixed, as required by the Google C++ Style Guide.
+#
+# Notes:
+# - clang-analyzer-* provides the static analysis Google's guide recommends.
+# - Some noisy/opinionated checks are disabled where they conflict with this
+#   codebase's deliberate patterns (see the trailing `-` entries).
+Checks: >
+  -*,
+  google-*,
+  readability-identifier-naming,
+  readability-braces-around-statements,
+  readability-redundant-control-flow,
+  misc-unused-using-decls,
+  modernize-use-nullptr,
+  modernize-use-override,
+  performance-*,
+  clang-analyzer-*,
+  -clang-analyzer-optin.core.EnumCastOutOfRange,
+  -google-readability-todo
+
+# Treat every enabled check as an error so the build fails on any violation.
+WarningsAsErrors: '*'
+
+# Report diagnostics from every first-party project header, but not third-party
+# headers (jsoncons, POCO) pulled in through the compile database.
+HeaderFilterRegex: '(^|.*/)(libCppMcp|tests|examples)/.*'
+
+FormatStyle: file
+
+CheckOptions:
+  # --- Class data members: private/protected with a trailing underscore ---
+  - key: readability-identifier-naming.PrivateMemberSuffix
+    value: '_'
+  - key: readability-identifier-naming.ProtectedMemberSuffix
+    value: '_'
+
+  # --- Types: CamelCase ---
+  - key: readability-identifier-naming.ClassCase
+    value: CamelCase
+  - key: readability-identifier-naming.StructCase
+    value: CamelCase
+  - key: readability-identifier-naming.EnumCase
+    value: CamelCase
+  - key: readability-identifier-naming.TypeAliasCase
+    value: CamelCase
+  - key: readability-identifier-naming.TypedefCase
+    value: CamelCase
+  - key: readability-identifier-naming.UnionCase
+    value: CamelCase
+
+  # --- Functions / methods: Google uses camelBack for methods ---
+  - key: readability-identifier-naming.FunctionCase
+    value: camelBack
+  - key: readability-identifier-naming.MethodCase
+    value: camelBack
+
+  # --- Namespaces ---
+  - key: readability-identifier-naming.NamespaceCase
+    value: CamelCase
+  - key: readability-identifier-naming.NamespaceIgnoredRegexp
+    value: '^fs$'
+
+  # --- Constants: kCamelCase (Google convention) ---
+  - key: readability-identifier-naming.GlobalConstantCase
+    value: CamelCase
+  - key: readability-identifier-naming.GlobalConstantPrefix
+    value: 'k'
+  - key: readability-identifier-naming.ConstexprVariableCase
+    value: CamelCase
+  - key: readability-identifier-naming.ConstexprVariablePrefix
+    value: 'k'
+  - key: readability-identifier-naming.EnumConstantCase
+    value: CamelCase
+
+  # --- Macros ---
+  - key: readability-identifier-naming.MacroDefinitionCase
+    value: UPPER_CASE
